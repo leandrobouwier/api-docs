@@ -4,15 +4,18 @@
   "_version": "23.0.0",
 
   "compilerOptions": {
-    "lib": ["es2024"],
+    "lib": ["es2022"],
+    "target": "es2022",
+
     "module": "NodeNext",
-    "target": "es2024",
+    "moduleResolution": "NodeNext",
+    "moduleDetection": "force",
+
     "allowImportingTsExtensions": true,
     "noEmit": true,
 
     "strict": true,
     "esModuleInterop": true,
-    "skipLibCheck": true,
-    "moduleResolution": "node16"
+    "skipLibCheck": true
   }
 }
